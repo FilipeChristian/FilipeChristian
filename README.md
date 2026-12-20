@@ -7,6 +7,6 @@ Right now I'm focused on building **web applications with C# and ASP.NET Core**,
 ### 🛠️ Tech stack
 
 - **Languages:** C# · JavaScript · HTML · CSS
-- **Back-end:** .NET · ASP.NET Core MVC · Object-Oriented Programming
+- **Back-end:** .NET · ASP.NET Core MVC · Object-Oriented Programming · Node.js · TypeScript
 - **Databases:** SQL Server · Entity Framework Core
 - **Tools:** Git · GitHub · VS Code
