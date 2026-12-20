@@ -4,9 +4,13 @@
 
 Right now I'm focused on building **web applications with C# and ASP.NET Core**, backed by **SQL Server** and **Entity Framework Core**, and taking them all the way from the first commit to deployment on a Linux server.
 
-### 🛠️ Tech stack
+### 🛠️ Tech Stack
 
-- **Languages:** C# · JavaScript · HTML · CSS
-- **Back-end:** .NET · ASP.NET Core MVC · Object-Oriented Programming · Node.js · TypeScript
-- **Databases:** SQL Server · Entity Framework Core
-- **Tools:** Git · GitHub · VS Code
+- **Back-end:** Node.js, Express, TypeScript, C# / .NET, ASP.NET Core (MVC and Web API), Python
+- **Front-end:** React, TypeScript, JavaScript, jQuery, HTML, CSS, Bootstrap
+- **Databases:** SQL Server, Oracle, Entity Framework, NHibernate, query and index optimization
+- **Architecture:** DDD, CQRS, SOLID, MVC
+- **Integration & Security:** Azure Service Bus, Kafka, Redis, JWT authentication
+- **DevOps:** Docker, CI/CD, Git (GitHub, GitLab)
+- **CMS:** WordPress
+- **Familiar with:** Java, PHP
